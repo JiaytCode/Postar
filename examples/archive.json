@@ -1,0 +1,42 @@
+[
+  {
+    "dataset": "ArchiveLocalMotif",
+    "task_type": "classification",
+    "profile": {
+      "n_samples": 140,
+      "n_channels": 1,
+      "series_length": 100,
+      "n_classes": 4,
+      "missing_ratio": 0.0,
+      "trend_strength": 0.16,
+      "seasonality_strength": 0.10,
+      "autocorr_strength": 0.32,
+      "spectral_entropy": 0.60,
+      "volatility": 0.59,
+      "sparsity": 0.0,
+      "class_imbalance": 1.1,
+      "anomaly_ratio": 0.0,
+      "forecast_horizon": 0
+    },
+    "candidates": [
+      {
+        "config_id": "conv_small_standardize",
+        "model_class": "convolutional",
+        "model_name": "InceptionTime",
+        "preprocessor": "standardize",
+        "budget": "small",
+        "utility": 0.88,
+        "rank": 1
+      },
+      {
+        "config_id": "shapelet_small_identity",
+        "model_class": "shapelet_interval",
+        "model_name": "ShapeletTransform",
+        "preprocessor": "identity",
+        "budget": "small",
+        "utility": 0.84,
+        "rank": 2
+      }
+    ]
+  }
+]
